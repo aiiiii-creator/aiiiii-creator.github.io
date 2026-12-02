@@ -1,0 +1,16 @@
+---
+layout: default
+permalink: /404.html
+noindex: true
+sitemap: false
+---
+<script>
+  (function () {
+    var p = window.location.pathname.toLowerCase().replace(/[^a-z0-9]+$/, "");
+    if (p === "/snake") { window.location.replace("/snake/"); }
+  })();
+</script>
+<div class="home">
+  <h1 class="page-heading">Page not found</h1>
+  <p>The page you asked for is not here. Please go to the <a href="{{ '/' | relative_url }}">home page</a>.</p>
+</div>
